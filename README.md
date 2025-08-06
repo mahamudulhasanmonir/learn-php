@@ -1,2 +1,5 @@
-# learn-php
-User wil be able to learn PHP and its structural things from here
+1. Validation:   Check input data in proper form.
+2. Sanitization: Remove illegal character from input data.   
+
+    A. filter_var(variable, filter, options) -> This functions validate and sanitize the input.
+    
